@@ -1,4 +1,4 @@
-Welcome to the crane wiki!
+Welcome to the Crane wiki!
 
 The wiki is currently under construction and should hopefully take shape over time.
 
