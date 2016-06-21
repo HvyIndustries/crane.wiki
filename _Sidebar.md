@@ -1,4 +1,4 @@
-**Contents**
+#Contents
 - [Getting Started](#getting-started)
 - [Crane's Features](#cranes-features)
 - [Crane's Limitations](#cranes-limitations)
