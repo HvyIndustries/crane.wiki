@@ -14,7 +14,7 @@ To install Crane, you have several options. You can either install it via the bu
 
 **Via the `.vsix` Download File**
 
-1. Go to the releases page
+1. Go to the [releases](https://github.com/HvyIndustries/crane/releases) page
 2. Download the `crane-[version].vsix` file from the relevant release
 3. Open VS Code
 4. Select `File -> Open` and choose the downloaded `.vsix` file
