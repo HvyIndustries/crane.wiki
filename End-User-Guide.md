@@ -1,3 +1,10 @@
+**Contents**
+- [Getting Started]()
+- [Crane's Features]()
+- [Crane's Limitations]()
+- [Crane Settings]()
+- [PHP Library Stubs]()
+
 ## Getting Started
 
 ### Installing Crane
@@ -42,20 +49,23 @@ It also does not currently parse phpDoc comments; these will just be ignored.
 
 Crane has a number of settings that can be configured in your global user settings, or in the workspace specific settings.
 
-**`"crane.showStatusBarBugReportLink"`**  
+**`crane.showStatusBarBugReportLink`**  
 This setting allows you to show or hide the link in the status bar footer prompting you to file a bug report if you find an issue with Crane.
 
-**`"crane.saveCache"`**  
+**`crane.saveCache`**  
 This setting allows you to enable or disable the cache functionality that stores the generated AST to a local file for fast access when reloading a project.
 
-**`"crane.debugMode"`**  
+**`crane.debugMode`**  
 This setting allows you to enable debug mode which generates log information about files being parsed and errors that might be generated. In future this may be expanded to show additional code analysis or suggestion debug information.
 
-**`"crane.phpstubsZipFile"`**  
+**`crane.phpstubsZipFile`**  
 This setting allows you to define where the PHP library stubs will be downloaded from.
 
 ## PHP Library Stubs
 
 These files, available on the [crane-php-stubs](https://github.com/HvyIndustries/crane-php-stubs) repository, contain "stub" classes/functions for built-in or selected 3rd party PHP extensions so that rich suggestions can be generated for them.
 
-You can add your own stubs by creating a new folder next to the existin
+You can add your own stubs by creating a new folder next to the existing directory and putting your stubs inside.  
+_TODO: Expand this_
+
+If you examine an existing stub (eg. [PDO.php](https://github.com/HvyIndustries/crane-php-stubs/blob/master/PDO.php)) then you will see the format required - all Crane needs is the class/function outline plus as much documentation as possible. No actual code inside each function is needed.
