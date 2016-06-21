@@ -1,5 +1,4 @@
-# Overview
-
+# Quick Links
 **[End User Guide]()**
 - [Getting Started](#getting-started)
 - [Crane's Features](#cranes-features)
