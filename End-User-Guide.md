@@ -1,9 +1,9 @@
 **Contents**
-- [Getting Started]()
-- [Crane's Features]()
-- [Crane's Limitations]()
-- [Crane Settings]()
-- [PHP Library Stubs]()
+- [Getting Started](#getting-started)
+- [Crane's Features](#cranes-features)
+- [Crane's Limitations](#cranes-limitations)
+- [Crane Settings](#crane-settings)
+- [PHP Library Stubs](#php-library-stubs)
 
 ## Getting Started
 
