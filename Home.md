@@ -6,10 +6,4 @@ This wiki documents both the [[end-user functionality|end user guide]] with guid
 
 ### Quick Links
 
-**[Project Roadmap|roadmap]**
-
-**End-User**
-- Installing Crane
-
-**Development**
-- Building Crane
+Use the sidebar on the right to quickly navigate around the Crane wiki.
