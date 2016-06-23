@@ -1,5 +1,6 @@
 **Contents**
 - [Getting Started](#getting-started)
+- [Commands](#commands)
 - [Crane's Features](#cranes-features)
 - [Crane's Limitations](#cranes-limitations)
 - [Crane Settings](#crane-settings)
@@ -34,6 +35,22 @@ Crane will initialise automatically when you open a PHP file and begin processin
 Simply start typing in a PHP file to have variables, functions, classes and more suggested. While VS Code has it's "24/7 code-completion", Crane specific code-completion is triggered when you type one of the following characters: `$` `.` `>` `:`
 
 If you have the cache setting enabled, then Crane will cache the generated AST to a local file for fast access when you close and re-open the project again. If you modify any of the files in the workspace outside of VS Code, you will need to regenerate this cache when you open the project again. To do this, press <kbd>F1</kbd> and type `crane rebuild cache`. This will then re-index the workspace and rebuild the cache file.
+
+## Commands
+
+Crane has some commands that you can run manually to perform certain actions:
+
+**`Report PHP Intellisense Bug`**  
+This command allows you to navigate directly to the GitHub issues page to report a bug with Crane.
+
+**`Reindex PHP files in the workspace`**  
+This command allows you to reindex all PHP files in the workspace. This is useful to rebuild the cache if something isn't working correctly.
+
+**`Delete all PHP file caches`**  
+This command deletes all of the existing workspace caches. Over time these cache files can build up and consume disk space, so running this command infrequently is probably a good idea.
+
+**`Download PHP library stubs`**  
+This command allows you to download and install the PHP library stubs for the built-in classes and selected PHP extensions.
 
 ## Crane's Features
 
