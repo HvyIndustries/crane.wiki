@@ -43,7 +43,7 @@ Crane has some commands that you can run manually to perform certain actions:
 **`Report PHP Intellisense Bug`**  
 This command allows you to navigate directly to the GitHub issues page to report a bug with Crane.
 
-**`Reindex PHP files in the workspace`**  
+**`Reindex PHP files in the workspace`** <kbd>Ctrl + Shift + R</kbd> or <kbd>Cmd + Shift + R</kbd> on Mac  
 This command allows you to reindex all PHP files in the workspace. This is useful to rebuild the cache if something isn't working correctly.
 
 **`Delete all PHP file caches`**  
@@ -51,6 +51,8 @@ This command deletes all of the existing workspace caches. Over time these cache
 
 **`Download PHP library stubs`**  
 This command allows you to download and install the PHP library stubs for the built-in classes and selected PHP extensions.
+
+These commands can be run by pressing <kbd>F1</kbd> and typing `crane` to see a list of suggestions.
 
 ## Crane's Features
 
