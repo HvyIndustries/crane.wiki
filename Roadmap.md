@@ -47,6 +47,7 @@ _(Items in ~~strikethrough~~ have been released)_
   - Global rename (variable, property, function, class, method, constant)
   - Change method signature
 
+[...]
 
 ### 1.0.0 Stable
 
