@@ -1,1 +1,55 @@
-Todo
+This is the project roadmap for Crane.
+
+_(Items in ~~strikethrough~~ have been released)_
+
+### ~~0.1.0~~
+
+- ~~Basic intellisense/code-completion~~
+
+### ~~0.2.0~~
+
+- ~~Instance variable suggestions~~
+- ~~Caching of workspace tree~~
+
+### 0.3.0
+
+- Better instance variable support (nested properties, function return values, etc)
+- Additional scope checking (inside `if` statements, etc)
+- Basic go to definition support on anything that has a `position` property on the tree (functions, classes, properties, methods, etc)
+  - Triggered by <kbd>F12</kbd>, <kbd>Ctrl + click</kbd>
+  - Peek definition
+- Hover provider (show information about symbol under cursor)
+- Signature helper to show parameters for functions and methods
+- Basic code analysis
+  - If statements set to assignment instead of comparison
+  - Unreachable code
+  - Variable defined but not used
+  - Parameter defined but not used
+
+### 0.4.0
+
+- Show references (find everywhere a function, class, property or method is used)
+- More code analysis
+  - Undefined variable
+  - Undefined function
+  - Undefined class
+  - Undefined property
+  - Undefined constant
+  - Undefined method
+- Basic refactoring
+  - Generate any of the undefined items above
+
+### 0.5.0
+
+- Support for phpDoc comments (this requires adding this feature to the `php-parser` library)
+- More refactoring _(make use of upcoming right click menu/menu bar items!)_
+  - Extract method
+  - Global rename (variable, property, function, class, method, constant)
+  - Change method signature
+
+
+### 1.0.0 Stable
+
+- Rock solid code-completion
+- Reliable refactoring
+- Useful code analysis
