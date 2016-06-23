@@ -1,5 +1,5 @@
 # Quick Links
-**[[Roadmap|roadmap]]
+**[[Roadmap|roadmap]]**
 
 **[[End User Guide|end-user-guide]]**
 - [[Getting Started|end-user-guide#getting-started]]
