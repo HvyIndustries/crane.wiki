@@ -11,6 +11,10 @@ _(Items in ~~strikethrough~~ have been released)_
 - ~~Instance variable suggestions~~
 - ~~Caching of workspace tree~~
 
+### 0.2.5
+
+- Implement re-written parser to improve stability and performance
+
 ### 0.3.0
 
 - Better instance variable support (nested properties, function return values, etc)
@@ -25,6 +29,7 @@ _(Items in ~~strikethrough~~ have been released)_
   - Unreachable code
   - Variable defined but not used
   - Parameter defined but not used
+  - Method/function defined but not used
 
 ### 0.4.0
 
