@@ -24,6 +24,8 @@ _(Items in ~~strikethrough~~ have been released)_
   - Peek definition
 - Hover provider (show information about symbol under cursor)
 - Signature helper to show parameters for functions and methods
+- Show references (find everywhere a function, class, property or method is used)
+- Workspace/file symbols
 - Basic code analysis
   - If statements set to assignment instead of comparison
   - Unreachable code
@@ -33,7 +35,6 @@ _(Items in ~~strikethrough~~ have been released)_
 
 ### 0.4.0
 
-- Show references (find everywhere a function, class, property or method is used)
 - More code analysis
   - Undefined variable
   - Undefined function
