@@ -11,11 +11,39 @@ _(Items in ~~strikethrough~~ have been released)_
 - ~~Instance variable suggestions~~
 - ~~Caching of workspace tree~~
 
-### 0.2.5
+### 0.3.0
 
 - Implement re-written parser to improve stability and performance
 
-### 0.3.0
+### 0.3.1
+
+- Format line on type
+- Method signature suggestion provider
+
+### 0.3.2
+
+- **Go to definition**
+- Peek definition
+
+### 0.3.3
+
+- Workspace symbol provider
+- File symbol provider
+
+### 0.3.4
+
+- PHP doc comment generation
+- Full PHP doc comment support (type hinting, description, return types)
+- Hover provider
+
+### 0.3.5
+
+- Find all references
+
+
+---
+
+### 0.3.x
 
 - Better instance variable support (nested properties, function return values, etc)
 - Additional scope checking (inside `if` statements, etc)
