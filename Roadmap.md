@@ -17,26 +17,30 @@ _(Items in ~~strikethrough~~ have been released)_
 
 ### 0.3.1
 
+- Namespace suggestion improvements
+
+### 0.4.0
+
 - Format line on type
 - Method signature suggestion provider
 
-### 0.3.2
+### 0.5.0
 
 - **Go to definition**
 - Peek definition
 
-### 0.3.3
+### 0.6.0
 
 - Workspace symbol provider
 - File symbol provider
 
-### 0.3.4
+### 0.7.0
 
 - PHP doc comment generation
 - Full PHP doc comment support (type hinting, description, return types)
 - Hover provider
 
-### 0.3.5
+### 0.8.0
 
 - Find all references
 
