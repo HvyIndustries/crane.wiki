@@ -11,11 +11,11 @@ _(Items in ~~strikethrough~~ have been released)_
 - ~~Instance variable suggestions~~
 - ~~Caching of workspace tree~~
 
-### 0.3.0
+### ~~0.3.0~~
 
-- Implement re-written parser to improve stability and performance
+- ~~Implement re-written parser to improve stability and performance~~
 
-### 0.3.1
+#### 0.3.1
 
 - Namespace suggestion improvements
 
