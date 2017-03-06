@@ -15,14 +15,14 @@ _(Items in ~~strikethrough~~ have been released)_
 
 - ~~Implement re-written parser to improve stability and performance~~
 
-#### 0.3.1
+#### ~~0.3.1~~
 
-- Namespace suggestion improvements
+- ~~Namespace suggestion improvements~~
 
 ### 0.4.0
 
-- Format line on type
-- Method signature suggestion provider
+- Workspace symbol provider
+- File symbol provider
 
 ### 0.5.0
 
@@ -31,16 +31,20 @@ _(Items in ~~strikethrough~~ have been released)_
 
 ### 0.6.0
 
-- Workspace symbol provider
-- File symbol provider
+- Method signature suggestion provider
 
 ### 0.7.0
+
+- Format line on type
+- Validation provider (remove all need for php cli)
+
+### 0.8.0
 
 - PHP doc comment generation
 - Full PHP doc comment support (type hinting, description, return types)
 - Hover provider
 
-### 0.8.0
+### 0.9.0
 
 - Find all references
 
