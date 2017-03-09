@@ -19,19 +19,23 @@ _(Items in ~~strikethrough~~ have been released)_
 
 - ~~Namespace suggestion improvements~~
 
+#### 0.3.2
+
+- **Basic go-to-definition provider** (works for classes, traits + interfaces only)
+- Bug fixes
+
 ### 0.4.0
 
-- Workspace symbol provider
 - File symbol provider
+- Method signature suggestion provider
 
 ### 0.5.0
 
-- **Go to definition**
-- Peek definition
+- Workspace symbol provider
 
 ### 0.6.0
 
-- Method signature suggestion provider
+- Full go to definition
 
 ### 0.7.0
 
