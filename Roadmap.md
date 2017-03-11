@@ -19,10 +19,10 @@ _(Items in ~~strikethrough~~ have been released)_
 
 - ~~Namespace suggestion improvements~~
 
-#### 0.3.2
+#### ~~0.3.2~~
 
-- **Basic go-to-definition provider** (works for classes, traits + interfaces only)
-- Bug fixes
+- ~~**Basic go-to-definition provider** (works for classes, traits + interfaces only)~~
+- ~~Bug fixes~~
 
 ### 0.4.0
 
@@ -32,6 +32,7 @@ _(Items in ~~strikethrough~~ have been released)_
 ### 0.5.0
 
 - Workspace symbol provider
+- Full go to definition (variables, functions, methods, properties, ctc)
 
 ### 0.6.0
 
