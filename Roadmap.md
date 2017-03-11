@@ -24,9 +24,16 @@ _(Items in ~~strikethrough~~ have been released)_
 - ~~**Basic go-to-definition provider** (works for classes, traits + interfaces only)~~
 - ~~Bug fixes~~
 
+#### 0.3.3
+
+- Document symbol provider
+
+#### 0.3.4
+
+- Support for `@var <type>` doc comments
+
 ### 0.4.0
 
-- File symbol provider
 - Method signature suggestion provider
 
 ### 0.5.0
