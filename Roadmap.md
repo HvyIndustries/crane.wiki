@@ -27,6 +27,7 @@ _(Items in ~~strikethrough~~ have been released)_
 #### 0.3.3
 
 - Document symbol provider
+- Workspace symbol provider
 
 #### 0.3.4
 
@@ -38,7 +39,6 @@ _(Items in ~~strikethrough~~ have been released)_
 
 ### 0.5.0
 
-- Workspace symbol provider
 - Full go to definition (variables, functions, methods, properties, ctc)
 
 ### 0.6.0
