@@ -24,14 +24,16 @@ _(Items in ~~strikethrough~~ have been released)_
 - ~~**Basic go-to-definition provider** (works for classes, traits + interfaces only)~~
 - ~~Bug fixes~~
 
-#### 0.3.3
+#### ~~0.3.3~~
 
-- Document symbol provider
-- Workspace symbol provider
+- ~~Document symbol provider~~
+- ~~Workspace symbol provider~~
 
 #### 0.3.4
 
 - Support for `@var <type>` doc comments
+- Add doc comment info to code completion
+- Vastly improve performance of code completion
 
 ### 0.4.0
 
